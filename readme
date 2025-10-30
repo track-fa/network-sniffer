@@ -1,0 +1,15 @@
+# 🕵️‍♂️ network  Packet Sniffer using Scapy
+
+A simple yet extensible **packet analyzer** built in Python using the **Scapy** library.  
+It captures live network traffic, parses **Ethernet**, **IP**, **TCP**, **UDP**, and **ICMP** headers,  
+and provides a structured view of packets in real time.
+
+---
+
+## Features
+- Captures and displays live packets
+- Parses Ethernet, IP, TCP, UDP, and ICMP layers
+- Displays MAC, IP addresses, ports, flags, and protocol types
+- Detects basic application-layer protocols (HTTP, DNS)
+- Ready for extension to other protocols (e.g., ARP, IPv6)
+- Built with OOP design for modular analysis
